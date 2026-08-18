@@ -1,0 +1,28 @@
+# ROS / Catkin
+build/
+devel/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+rl_env/
+venv/
+.venv/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ROS bags / databases
+*.bag
+*.db
+*.sqlite
+pybullet/models_v7/
